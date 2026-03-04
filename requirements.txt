@@ -1,0 +1,17 @@
+# Core CV + ML
+ultralytics>=8.0.0       # YOLOv8 for detection + tracking
+mediapipe>=0.10.0        # Pose estimation (keypoints)
+opencv-python>=4.8.0     # Video/frame processing
+torch>=2.0.0             # PyTorch for classifier
+torchvision>=0.15.0
+
+# Data + Utils
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0
+Pillow>=9.0.0
+
+# UI + Deployment
+gradio>=4.0.0            # Web UI
+
+# Experiment tracking (optional but recommended)
+# wandb                  # uncomment when ready to track training runs
