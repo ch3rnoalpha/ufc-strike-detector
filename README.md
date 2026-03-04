@@ -9,7 +9,7 @@ classifies strike types, and produces per-fighter statistics.
 
 ## Demo
 
-*(Add a GIF of the annotated output here once you have one — this is the most important part of the README)*
+*(Coming soon)*
 
 ---
 
