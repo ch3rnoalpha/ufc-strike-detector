@@ -16,8 +16,8 @@ classifies strike types, and produces per-fighter statistics.
 ## Features
 
 - ✅ Fighter detection and tracking across frames (YOLOv8 + ByteTrack)
-- ✅ Body pose estimation (MediaPipe)
-- ✅ Per-fighter strike statistics
+- 🔄 Body pose estimation (MediaPipe)
+- 🔄 Per-fighter strike statistics
 - 🔄 Strike type classification — jab, cross, hook, kick, knee (in progress)
 - 🔄 Round-by-round breakdown
 - 🔄 Heatmap of strike landing zones
@@ -38,38 +38,7 @@ classifies strike types, and produces per-fighter statistics.
 
 ---
 
-## Getting Started
 
-### 1. Clone the repo
-```bash
-git clone https://github.com/yourusername/ufc-strike-detector
-cd ufc-strike-detector
-```
-
-### 2. Install dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 3. Run the app
-```bash
-python app.py
-```
-Open `http://localhost:7860` in your browser, upload a clip, and hit Analyse.
-
-### 4. Test individual modules
-```bash
-# Test frame extraction
-python src/ingest.py data/raw/your_clip.mp4
-
-# Test detection only
-python src/detect.py data/raw/your_clip.mp4
-
-# Test pose on a single image
-python src/pose.py data/frames/frame_0001.jpg
-```
-
----
 
 ## Project Structure
 
